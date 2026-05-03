@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(echo \"PID: $!\")",
+      "Read(//c/Users/ortiz/AppData/Roaming/**)",
+      "Read(//c/Users/ortiz/**)",
+      "Read(//tmp/**)",
+      "Bash(npx tsc *)",
+      "Bash(taskkill /F /IM electron.exe /T)",
+      "Bash(taskkill /F /IM node.exe /T)",
+      "Bash(taskkill /F /IM electron.exe)",
+      "Bash(taskkill /F /IM node.exe)",
+      "PowerShell(Get-Process -Name \"electron\" -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force)",
+      "PowerShell(Get-Process -Name \"node\" -ErrorAction SilentlyContinue)",
+      "Bash(tasklist)",
+      "Bash(findstr /i \"electron\")",
+      "Bash(ping -n 15 127.0.0.1)",
+      "PowerShell(Set-Location C:\\\\jrg; $env:PATH = \"C:\\\\Program Files\\\\nodejs;$env:PATH\"; Start-Process -FilePath \"C:\\\\Program Files\\\\nodejs\\\\npm.cmd\" -ArgumentList \"run dev\" -WorkingDirectory \"C:\\\\jrg\" -WindowStyle Normal)",
+      "PowerShell(Get-Process | Where-Object { $_.Name -match \"node|electron|vite\" } | Select-Object Name, Id)",
+      "PowerShell($npmPath = \\(Get-Command npm -ErrorAction SilentlyContinue\\).Source; Write-Output \"npm: $npmPath\"; node --version; npm --version)",
+      "PowerShell(Set-Location C:\\\\jrg; Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"Set-Location C:\\\\jrg; npm run dev\" -WindowStyle Normal)"
+    ]
+  }
+}
